@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 120" role="img" aria-labelledby="title description">
+  <title id="title">Salón JA</title>
+  <desc id="description">Logotipo de Salón JA, estudio de belleza.</desc>
+  <g fill="none" stroke="#788064" stroke-width="1.35">
+    <circle cx="60" cy="60" r="49" />
+    <path d="M25 83c9-5 17-6 24-4m22-54c-2 10-1 18 4 24" stroke-linecap="round" />
+  </g>
+  <text x="29" y="77" fill="#292a25" font-family="Georgia, 'Times New Roman', serif" font-size="43" letter-spacing="-5">J</text>
+  <text x="49" y="78" fill="#788064" font-family="Georgia, 'Times New Roman', serif" font-size="45" font-style="italic" letter-spacing="-5">A</text>
+  <path d="M137 83h32" stroke="#788064" stroke-width="1.4" />
+  <text x="137" y="59" fill="#292a25" font-family="Georgia, 'Times New Roman', serif" font-size="31" letter-spacing="3.1">SALÓN JA</text>
+  <text x="181" y="85" fill="#788064" font-family="Arial, sans-serif" font-size="9" letter-spacing="4.2">BEAUTY STUDIO</text>
+</svg>
